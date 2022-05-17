@@ -17,7 +17,6 @@ conda activate mkdocs
 Dentro do ambiente criado, instale os pacotes necessários com os seguintes comandos:
 ```
 conda install -c conda-forge mkdocs
-pip install mkdocs-video
 pip install mkdocs-material 
 pip install mkdocs-video
 pip install mkdocs-pdf-export-plugin
