@@ -33,11 +33,12 @@ Para criar um template da documentação:
 mkdocs new NomeProjeto
 ```
 
-Para visualizar o template da documentação `NomeProjeto` no navegador:
+Para visualizar o template da documentação, entre no diretório `NomeProjeto` e digite:
 
 ```
 mkdocs serve
 ```
+
 E acesse o endereço `http://127.0.0.1:8000/`.
 
 Todas as modificações feitas nos arquivos do template, são automaticamente atualizadas na página. 
